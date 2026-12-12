@@ -12,8 +12,8 @@
  "status": "ACTIVE",
  "description": "Tradfi✔ 定比跟单 不设止损 不要跳车 满人跟超爽 或爽歪歪了呀",
  "descTranslate": null,
- "favoriteCount": 5741,
- "currentCopyCount": 987,
+ "favoriteCount": 5817,
+ "currentCopyCount": 972,
  "maxCopyCount": 1000,
  "riskControlMaxCopyCount": null,
  "finalEffectiveMaxCopyCount": null,
@@ -22,8 +22,8 @@
  "marginBalance": "13361.34849039",
  "initInvestAsset": "USDT",
  "futuresType": "UM",
- "aumAmount": "4413394.41648084",
- "copyAum": "4400033.06799045",
+ "aumAmount": "4892525.41239641",
+ "copyAum": "4879164.06390602",
  "copierPnl": "1582140.35436800",
  "copierPnlAsset": "USDT",
  "profitSharingRate": "15.00",
@@ -36,8 +36,8 @@
   "API_KEY_TRADE"
  ],
  "positionShow": false,
- "mockCopyCount": 11902,
- "sharpRatio": "4.27885240",
+ "mockCopyCount": 12175,
+ "sharpRatio": "4.26083611",
  "hasMock": false,
  "lockPeriod": 7,
  "copierLockPeriodTime": null,
@@ -79,20 +79,6 @@
    "cnDescribe": null,
    "sort": 2,
    "tagLangKeyMessage": "API",
-   "descLangKeyMessage": null
-  },
-  {
-   "tagName": "Money_Maker",
-   "tagLangKey": "tag_lang_money_maker",
-   "descLangKey": "desc_lang_money_maker",
-   "describeParams": {
-    "name": "爽翻天",
-    "ranking": "5"
-   },
-   "enDescribe": null,
-   "cnDescribe": null,
-   "sort": 3,
-   "tagLangKeyMessage": "Money Maker",
    "descLangKeyMessage": null
   }
  ],
