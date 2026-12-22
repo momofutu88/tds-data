@@ -19,12 +19,12 @@
  "finalEffectiveMaxCopyCount": null,
  "totalCopyCount": 1139,
  "closeLeadCount": 1,
- "marginBalance": "39081.80378043",
+ "marginBalance": "33206.21304157",
  "initInvestAsset": "USDT",
  "futuresType": "UM",
- "aumAmount": "45300.97978995",
- "copyAum": "6219.17600952",
- "copierPnl": "-8341.82757893",
+ "aumAmount": "38669.02939447",
+ "copyAum": "5462.81635290",
+ "copierPnl": "-9107.83834560",
  "copierPnlAsset": "USDT",
  "profitSharingRate": "10.00",
  "unrealizedProfitShareAmount": "0",
@@ -36,7 +36,7 @@
  ],
  "positionShow": false,
  "mockCopyCount": 386,
- "sharpRatio": "0.70236933",
+ "sharpRatio": "0.64562173",
  "hasMock": false,
  "lockPeriod": 30,
  "copierLockPeriodTime": null,
@@ -61,7 +61,7 @@
    "tagLangKey": "tag_lang_tradfi",
    "descLangKey": "desc_lang_tradfi",
    "describeParams": {
-    "lastTradFiTime": "1797410484894"
+    "lastTradFiTime": "1797860191086"
    },
    "enDescribe": "Traded TradFi symbols in the last 7 days or currently holding TradFi positions",
    "cnDescribe": "7天内交易过TradFi品种或当前持有TradFi持仓",
@@ -84,7 +84,7 @@
  "pgcUsername": "Square-Creator-67d593746",
  "syncSetting": false,
  "syncSettingCount": 2,
- "lastTradeTime": 1797665155648,
+ "lastTradeTime": 1797921151498,
  "rebateFee": "433.17260910",
  "aiSummary": null,
  "signTradFi": true,
@@ -92,5 +92,7 @@
  "cooldownDurationHours": null,
  "monthlyReopenLimit": null,
  "monthlyRemaining": null,
+ "copyCountChange7d": 1,
+ "copyCountChangeRate7d": 7.14285714,
  "favorite": false
 }
