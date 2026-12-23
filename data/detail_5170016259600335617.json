@@ -12,19 +12,19 @@
  "status": "ACTIVE",
  "description": "Tradfi✔ 定比跟单 不设止损 不要跳车 满人跟超爽 或爽歪歪了呀",
  "descTranslate": null,
- "favoriteCount": 6592,
- "currentCopyCount": 1000,
+ "favoriteCount": 6654,
+ "currentCopyCount": 965,
  "maxCopyCount": 1000,
  "riskControlMaxCopyCount": null,
  "finalEffectiveMaxCopyCount": null,
- "totalCopyCount": 5622,
+ "totalCopyCount": 5629,
  "closeLeadCount": 16,
- "marginBalance": "15602.06795419",
+ "marginBalance": "15630.32566642",
  "initInvestAsset": "USDT",
  "futuresType": "UM",
- "aumAmount": "5503954.41376754",
- "copyAum": "5488352.34581335",
- "copierPnl": "2069259.10487513",
+ "aumAmount": "4877238.05882805",
+ "copyAum": "4861607.73316163",
+ "copierPnl": "1905876.60173345",
  "copierPnlAsset": "USDT",
  "profitSharingRate": "30.00",
  "unrealizedProfitShareAmount": "0",
@@ -35,8 +35,8 @@
   "API_KEY_TRADE"
  ],
  "positionShow": false,
- "mockCopyCount": 14196,
- "sharpRatio": "4.43958861",
+ "mockCopyCount": 14417,
+ "sharpRatio": "4.43063244",
  "hasMock": false,
  "lockPeriod": 7,
  "copierLockPeriodTime": null,
@@ -50,7 +50,7 @@
    "tagLangKey": "tag_lang_tradfi",
    "descLangKey": "desc_lang_tradfi",
    "describeParams": {
-    "lastTradFiTime": "1797920573320"
+    "lastTradFiTime": "1797967672442"
    },
    "enDescribe": "Traded TradFi symbols in the last 7 days or currently holding TradFi positions",
    "cnDescribe": "7天内交易过TradFi品种或当前持有TradFi持仓",
@@ -68,6 +68,20 @@
    "sort": 2,
    "tagLangKeyMessage": "API",
    "descLangKeyMessage": null
+  },
+  {
+   "tagName": "Money_Maker",
+   "tagLangKey": "tag_lang_money_maker",
+   "descLangKey": "desc_lang_money_maker",
+   "describeParams": {
+    "name": "爽翻天",
+    "ranking": "5"
+   },
+   "enDescribe": null,
+   "cnDescribe": null,
+   "sort": 3,
+   "tagLangKeyMessage": "Money Maker",
+   "descLangKeyMessage": null
   }
  ],
  "feedAgreement": true,
@@ -84,7 +98,7 @@
  "pgcUsername": "Square-Creator-7ce9d5cc2d7c1",
  "syncSetting": true,
  "syncSettingCount": 2,
- "lastTradeTime": 1797920543678,
+ "lastTradeTime": 1797967673873,
  "rebateFee": "18979.26202262",
  "aiSummary": null,
  "signTradFi": true,
@@ -92,7 +106,7 @@
  "cooldownDurationHours": null,
  "monthlyReopenLimit": null,
  "monthlyRemaining": null,
- "copyCountChange7d": 0,
- "copyCountChangeRate7d": 0.0,
+ "copyCountChange7d": -35,
+ "copyCountChangeRate7d": -3.5,
  "favorite": false
 }
