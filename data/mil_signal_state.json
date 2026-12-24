@@ -1,1 +1,1 @@
-{"open": [{"symbol": "HYPEUSDT", "side": "Long", "opened_ms": 1798048892150, "entry": 68.14445833, "max_qty": 400.0, "closed_qty": 273.52, "leverage": "20"}, {"symbol": "METAUSDT", "side": "Short", "opened_ms": 1797447055337, "entry": 698.77259259, "max_qty": 230.0, "closed_qty": 40.0, "leverage": "15"}], "ts": 1798096860748}
+{"open": [{"symbol": "METAUSDT", "side": "Short", "opened_ms": 1797447055337, "entry": 698.77259259, "max_qty": 230.0, "closed_qty": 40.0, "leverage": "15"}], "ts": 1798124348252}
