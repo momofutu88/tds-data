@@ -35,8 +35,8 @@
   "MEDIUM_LEVERAGE"
  ],
  "positionShow": false,
- "mockCopyCount": 6684,
- "sharpRatio": "0.64648028",
+ "mockCopyCount": 6682,
+ "sharpRatio": "0.67299115",
  "hasMock": false,
  "lockPeriod": 0,
  "copierLockPeriodTime": null,
