@@ -19,12 +19,12 @@
  "finalEffectiveMaxCopyCount": null,
  "totalCopyCount": 665,
  "closeLeadCount": 1,
- "marginBalance": "7201.99043676",
+ "marginBalance": "9711.79147230",
  "initInvestAsset": "USDT",
  "futuresType": "UM",
- "aumAmount": "10788.66133439",
- "copyAum": "3586.67089763",
- "copierPnl": "-25771.72069154",
+ "aumAmount": "14363.27867206",
+ "copyAum": "4651.48719976",
+ "copierPnl": "-24634.94789282",
  "copierPnlAsset": "USDT",
  "profitSharingRate": "10.00",
  "unrealizedProfitShareAmount": "0",
@@ -32,12 +32,11 @@
  "endTime": null,
  "closedTime": null,
  "tag": [
-  "MEDIUM_LEVERAGE",
   "API_KEY_TRADE"
  ],
  "positionShow": true,
  "mockCopyCount": 563,
- "sharpRatio": "0.49799703",
+ "sharpRatio": "0.50114046",
  "hasMock": false,
  "lockPeriod": 0,
  "copierLockPeriodTime": null,
@@ -62,7 +61,7 @@
    "tagLangKey": "tag_lang_tradfi",
    "descLangKey": "desc_lang_tradfi",
    "describeParams": {
-    "lastTradFiTime": "1798441216276"
+    "lastTradFiTime": "1798530671282"
    },
    "enDescribe": "Traded TradFi symbols in the last 7 days or currently holding TradFi positions",
    "cnDescribe": "7天内交易过TradFi品种或当前持有TradFi持仓",

@@ -31,12 +31,10 @@
  "startTime": 1727489493797,
  "endTime": null,
  "closedTime": null,
- "tag": [
-  "MEDIUM_LEVERAGE"
- ],
+ "tag": [],
  "positionShow": false,
- "mockCopyCount": 6681,
- "sharpRatio": "0.91013318",
+ "mockCopyCount": 6678,
+ "sharpRatio": "0.93957617",
  "hasMock": false,
  "lockPeriod": 0,
  "copierLockPeriodTime": null,
@@ -92,7 +90,7 @@
  "cooldownDurationHours": null,
  "monthlyReopenLimit": null,
  "monthlyRemaining": null,
- "copyCountChange7d": 0,
- "copyCountChangeRate7d": 0.0,
+ "copyCountChange7d": -1,
+ "copyCountChangeRate7d": -14.28571428,
  "favorite": false
 }
